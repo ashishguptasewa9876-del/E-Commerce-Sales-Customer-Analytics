@@ -128,7 +128,9 @@ The project uses the Brazilian E-Commerce Public Dataset by Olist.
 
 To demonstrate practical skills in data cleaning, exploratory data analysis, SQL querying, business analysis, and interactive dashboard development.
 
+## Power BI Dashboard
 
+![E-Commerce Sales Dashboard](dashboard.png)
 
 \## Author
 
